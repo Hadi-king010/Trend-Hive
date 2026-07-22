@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
 
 <meta charset="UTF-8">
@@ -10,143 +11,190 @@
 <style>
 
 *{
-    margin:0;
-    padding:0;
-    box-sizing:border-box;
-    font-family:Arial,sans-serif;
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
 }
 
 body{
-    background:#f4f4f4;
+background:#f7f7f7;
 }
+
 
 /* Header */
 
 header{
-    background:#111;
-    color:white;
-    padding:15px 20px;
-    display:flex;
-    justify-content:space-between;
-    align-items:center;
+background:#111;
+color:white;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:18px 30px;
 }
+
 
 .logo{
-    font-size:28px;
-    font-weight:bold;
+font-size:28px;
+font-weight:bold;
 }
+
 
 nav a{
-    color:white;
-    text-decoration:none;
-    margin:0 8px;
+color:white;
+text-decoration:none;
+margin:10px;
+font-size:16px;
 }
 
 
-/* Search */
+/* Hero */
 
-.search{
-    text-align:center;
-    padding:20px;
-}
+.hero{
 
-.search input{
-    width:80%;
-    padding:12px;
-    border-radius:25px;
-    border:1px solid #ccc;
+background:linear-gradient(120deg,#111,#555);
+color:white;
+padding:70px 20px;
+text-align:center;
+
 }
 
 
-/* Banner */
-
-.banner{
-    background:#111;
-    color:white;
-    text-align:center;
-    padding:60px 20px;
-}
-
-.banner h1{
-    font-size:40px;
-}
-
-.banner p{
-    margin:15px;
+.hero h1{
+font-size:45px;
 }
 
 
-/* Button */
+.hero p{
+font-size:20px;
+margin:15px;
+}
+
 
 .btn{
-    background:white;
-    color:black;
-    padding:12px 25px;
-    border-radius:25px;
-    text-decoration:none;
+
+background:white;
+color:#111;
+padding:12px 30px;
+border-radius:30px;
+text-decoration:none;
+display:inline-block;
+
 }
+
 
 
 /* Categories */
 
-.categories{
-    text-align:center;
-    padding:30px;
+.section{
+
+padding:40px 20px;
+text-align:center;
+
 }
 
-.categories a{
-    display:inline-block;
-    background:#111;
-    color:white;
-    padding:15px 30px;
-    margin:10px;
-    border-radius:25px;
-    text-decoration:none;
+
+.categories{
+
+display:flex;
+justify-content:center;
+gap:20px;
+flex-wrap:wrap;
+
 }
+
+
+.category{
+
+background:#111;
+color:white;
+padding:20px 40px;
+border-radius:20px;
+text-decoration:none;
+
+}
+
 
 
 /* Products */
 
+
 .products{
-    display:flex;
-    flex-wrap:wrap;
-    justify-content:center;
-    gap:20px;
-    padding:20px;
+
+display:flex;
+justify-content:center;
+gap:25px;
+flex-wrap:wrap;
+
 }
+
+
 
 .card{
-    background:white;
-    width:250px;
-    padding:15px;
-    border-radius:15px;
-    text-align:center;
-    box-shadow:0 0 10px #ccc;
+
+background:white;
+width:260px;
+padding:15px;
+border-radius:15px;
+box-shadow:0 0 15px #ddd;
+text-align:center;
+
 }
+
 
 .card img{
-    width:100%;
-    height:200px;
-    object-fit:cover;
-    border-radius:10px;
+
+width:100%;
+height:220px;
+object-fit:cover;
+border-radius:10px;
+
 }
 
-.price{
-    color:green;
-    font-size:20px;
-    font-weight:bold;
+
+.card h3{
+
+margin:15px 0;
+
 }
+
+
+.price{
+
+color:green;
+font-size:22px;
+font-weight:bold;
+
+}
+
+
+
+.buy{
+
+background:#111;
+color:white;
+padding:10px 25px;
+border-radius:20px;
+border:0;
+margin-top:10px;
+
+}
+
 
 
 /* Footer */
 
+
 footer{
-    background:#111;
-    color:white;
-    text-align:center;
-    padding:20px;
-    margin-top:30px;
+
+background:#111;
+color:white;
+text-align:center;
+padding:20px;
+margin-top:40px;
+
 }
+
 
 
 /* Mobile */
@@ -154,13 +202,19 @@ footer{
 @media(max-width:600px){
 
 header{
-    flex-direction:column;
-    gap:15px;
+
+flex-direction:column;
+gap:15px;
+
 }
 
-.banner h1{
-    font-size:30px;
+
+.hero h1{
+
+font-size:32px;
+
 }
+
 
 }
 
@@ -169,14 +223,17 @@ header{
 </head>
 
 
+
 <body>
 
 
 <header>
 
+
 <div class="logo">
 TREND HIVE
 </div>
+
 
 <nav>
 
@@ -186,55 +243,83 @@ TREND HIVE
 
 <a href="watches.html">Watches</a>
 
+<a href="cart.html">Cart</a>
+
 </nav>
+
 
 </header>
 
 
 
-<div class="search">
 
-<input type="text" placeholder="Search Products">
-
-</div>
+<section class="hero">
 
 
+<h1>
+Welcome To TREND HIVE
+</h1>
 
-<section class="banner">
 
-<h1>Welcome To TREND HIVE</h1>
+<p>
+Latest Fashion Shoes & Premium Watches
+</p>
 
-<p>Fashion Shoes & Premium Watches Store</p>
 
-<a class="btn" href="shoes.html">
+<a href="shoes.html" class="btn">
 Shop Now
 </a>
+
 
 </section>
 
 
 
-<section class="categories">
 
-<h2>Shop Categories</h2>
 
-<a href="shoes.html">
+<section class="section">
+
+
+<h2>
+Shop Categories
+</h2>
+
+
+<br>
+
+
+<div class="categories">
+
+
+<a class="category" href="shoes.html">
 👟 Shoes
 </a>
 
-<a href="watches.html">
+
+<a class="category" href="watches.html">
 ⌚ Watches
 </a>
 
 
+</div>
+
+
 </section>
 
 
 
-<h2 style="text-align:center;">
+
+
+
+<section class="section">
+
+
+<h2>
 Featured Products
 </h2>
 
+
+<br>
 
 
 <div class="products">
@@ -244,13 +329,21 @@ Featured Products
 
 <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff">
 
-<h3>Premium Shoes</h3>
+<h3>
+Premium Shoes
+</h3>
 
 <p class="price">
 Rs.4999
 </p>
 
+<button class="buy">
+Add Cart
+</button>
+
 </div>
+
+
 
 
 
@@ -258,28 +351,60 @@ Rs.4999
 
 <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30">
 
-<h3>Luxury Watch</h3>
+<h3>
+Luxury Watch
+</h3>
 
 <p class="price">
 Rs.2999
 </p>
 
+<button class="buy">
+Add Cart
+</button>
+
 </div>
 
 
 
+
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1549298916-b41d501d3772">
+
+<h3>
+Running Shoes
+</h3>
+
+<p class="price">
+Rs.3999
+</p>
+
+<button class="buy">
+Add Cart
+</button>
+
 </div>
+
+
+</div>
+
+
+</section>
+
 
 
 
 
 <footer>
 
-TREND HIVE © 2026
+TREND HIVE © 2026 | All Rights Reserved
 
 </footer>
 
 
 
 </body>
+
 </html>
