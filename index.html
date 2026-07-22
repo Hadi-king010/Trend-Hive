@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>TREND HIVE</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:#f4f4f4;
+}
+
+/* Header */
+
+header{
+    background:#111;
+    color:white;
+    padding:15px 20px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:bold;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 8px;
+}
+
+
+/* Search */
+
+.search{
+    text-align:center;
+    padding:20px;
+}
+
+.search input{
+    width:80%;
+    padding:12px;
+    border-radius:25px;
+    border:1px solid #ccc;
+}
+
+
+/* Banner */
+
+.banner{
+    background:#111;
+    color:white;
+    text-align:center;
+    padding:60px 20px;
+}
+
+.banner h1{
+    font-size:40px;
+}
+
+.banner p{
+    margin:15px;
+}
+
+
+/* Button */
+
+.btn{
+    background:white;
+    color:black;
+    padding:12px 25px;
+    border-radius:25px;
+    text-decoration:none;
+}
+
+
+/* Categories */
+
+.categories{
+    text-align:center;
+    padding:30px;
+}
+
+.categories a{
+    display:inline-block;
+    background:#111;
+    color:white;
+    padding:15px 30px;
+    margin:10px;
+    border-radius:25px;
+    text-decoration:none;
+}
+
+
+/* Products */
+
+.products{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:20px;
+    padding:20px;
+}
+
+.card{
+    background:white;
+    width:250px;
+    padding:15px;
+    border-radius:15px;
+    text-align:center;
+    box-shadow:0 0 10px #ccc;
+}
+
+.card img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+    border-radius:10px;
+}
+
+.price{
+    color:green;
+    font-size:20px;
+    font-weight:bold;
+}
+
+
+/* Footer */
+
+footer{
+    background:#111;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:30px;
+}
+
+
+/* Mobile */
+
+@media(max-width:600px){
+
+header{
+    flex-direction:column;
+    gap:15px;
+}
+
+.banner h1{
+    font-size:30px;
+}
+
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<header>
+
+<div class="logo">
+TREND HIVE
+</div>
+
+<nav>
+
+<a href="index.html">Home</a>
+
+<a href="shoes.html">Shoes</a>
+
+<a href="watches.html">Watches</a>
+
+</nav>
+
+</header>
+
+
+
+<div class="search">
+
+<input type="text" placeholder="Search Products">
+
+</div>
+
+
+
+<section class="banner">
+
+<h1>Welcome To TREND HIVE</h1>
+
+<p>Fashion Shoes & Premium Watches Store</p>
+
+<a class="btn" href="shoes.html">
+Shop Now
+</a>
+
+</section>
+
+
+
+<section class="categories">
+
+<h2>Shop Categories</h2>
+
+<a href="shoes.html">
+👟 Shoes
+</a>
+
+<a href="watches.html">
+⌚ Watches
+</a>
+
+
+</section>
+
+
+
+<h2 style="text-align:center;">
+Featured Products
+</h2>
+
+
+
+<div class="products">
+
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff">
+
+<h3>Premium Shoes</h3>
+
+<p class="price">
+Rs.4999
+</p>
+
+</div>
+
+
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30">
+
+<h3>Luxury Watch</h3>
+
+<p class="price">
+Rs.2999
+</p>
+
+</div>
+
+
+
+</div>
+
+
+
+
+<footer>
+
+TREND HIVE © 2026
+
+</footer>
+
+
+
+</body>
+</html>

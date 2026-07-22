@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>TREND HIVE Cart</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:#f5f5f5;
+}
+
+header{
+background:#111;
+color:white;
+padding:20px;
+text-align:center;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin:10px;
+}
+
+.cart{
+padding:30px;
+}
+
+.item{
+background:white;
+max-width:500px;
+margin:20px auto;
+padding:20px;
+border-radius:15px;
+box-shadow:0 0 10px #ccc;
+}
+
+.price{
+color:green;
+font-size:22px;
+font-weight:bold;
+}
+
+input{
+width:60px;
+padding:8px;
+}
+
+button{
+background:#111;
+color:white;
+border:none;
+padding:10px 20px;
+border-radius:20px;
+cursor:pointer;
+}
+
+.total{
+text-align:center;
+font-size:25px;
+font-weight:bold;
+margin:30px;
+}
+
+footer{
+background:#111;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<header>
+
+<h1>TREND HIVE</h1>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="cart.html">Cart</a>
+</nav>
+
+</header>
+
+
+
+<div class="cart">
+
+<h2 style="text-align:center;">
+Your Cart
+</h2>
+
+
+<div class="item" id="item1">
+
+<h3>Premium Sports Shoes</h3>
+
+<p class="price">
+Rs. 4999
+</p>
+
+Quantity:
+<input type="number" value="1" min="1" onchange="calculateTotal()">
+
+<br><br>
+
+<button onclick="removeItem('item1')">
+Remove
+</button>
+
+</div>
+
+
+
+<div class="item" id="item2">
+
+<h3>Luxury Watch</h3>
+
+<p class="price">
+Rs. 2999
+</p>
+
+Quantity:
+<input type="number" value="1" min="1" onchange="calculateTotal()">
+
+<br><br>
+
+<button onclick="removeItem('item2')">
+Remove
+</button>
+
+</div>
+
+
+<div class="total" id="total">
+Total: Rs. 7998
+</div>
+
+
+</div>
+
+
+
+<footer>
+TREND HIVE © 2026
+</footer>
+
+
+
+<script>
+
+function calculateTotal(){
+
+let items = document.querySelectorAll(".item");
+
+let total = 0;
+
+
+items.forEach(function(item){
+
+let price = item.querySelector(".price").innerText.replace("Rs. ","");
+
+let quantity = item.querySelector("input").value;
+
+total += price * quantity;
+
+});
+
+
+document.getElementById("total").innerHTML =
+"Total: Rs. " + total;
+
+}
+
+
+
+function removeItem(id){
+
+let item = document.getElementById(id);
+
+item.remove();
+
+calculateTotal();
+
+}
+
+
+calculateTotal();
+
+</script>
+
+
+
+</body>
+
+</html>
